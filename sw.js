@@ -1,5 +1,5 @@
 // Keeps the app shell available offline. Notes themselves live in IndexedDB.
-const CACHE = 'notebox-shell-v1'
+const CACHE = 'notebox-shell-v2'
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon-192.png'])))
   self.skipWaiting()
